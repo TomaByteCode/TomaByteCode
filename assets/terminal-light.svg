@@ -31,7 +31,7 @@
   <line x1="315" y1="62" x2="315" y2="288" stroke="#DDD6FE" stroke-width="1" stroke-dasharray="4 4" />
 
   <g transform="translate(350, 74)" class="mono">
-    <text x="0" y="0"><tspan class="cyan">YOUR_USERNAME</tspan><tspan class="muted">@</tspan><tspan class="pink">czechia</tspan></text>
+    <text x="0" y="0"><tspan class="cyan">TomaByteCode</tspan><tspan class="muted">@</tspan><tspan class="pink">czechia</tspan></text>
     <text x="0" y="18" class="muted">────────────────────────────────────────────────────</text>
 
     <text x="0" y="46"><tspan class="key">Role         </tspan><tspan class="muted">:: </tspan><tspan class="val">IT Student &amp; Aspiring Software Developer</tspan></text>
