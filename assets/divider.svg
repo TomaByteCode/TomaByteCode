@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 18" width="100%" height="18">
+  <defs>
+    <linearGradient id="div-base" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0" />
+      <stop offset="20%" stop-color="#6D28D9" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7" />
+      <stop offset="80%" stop-color="#6D28D9" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pulse-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#EC4899" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <style>
+      .beam { animation: slide 5.5s ease-in-out infinite; }
+      @keyframes slide {
+        0% { transform: translateX(-260px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(1260px); opacity: 0; }
+      }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <rect x="0" y="8" width="1200" height="1.5" fill="url(#div-base)" />
+  <rect x="0" y="7.2" width="220" height="3" rx="1.5" fill="url(#pulse-beam)" class="beam" />
+</svg>
