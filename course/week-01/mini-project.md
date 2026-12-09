@@ -40,6 +40,6 @@ Each person pays: 231.14
 
 - Ask for the person's name and greet them at the start.
 - Round each person's share up to the next whole number. (Search for `std::ceil` on cppreference.)
-- Save it as `bill.cpp` and commit it to Git. You will learn Git properly in Week 5, but you can already try `git add` and `git commit`.
+- Save it as `bill.cpp` and commit it to Git. You will learn Git properly in Week 8, but you can already try `git add` and `git commit`.
 
 Solution: [solutions/mini-project.cpp](solutions/mini-project.cpp). Try it first.

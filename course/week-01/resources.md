@@ -9,8 +9,8 @@
 **Also useful:** [cppreference.com](https://en.cppreference.com/) for looking up anything.
 
 **About YouTube C++ series:** many people recommend "The Cherno" C++ playlist.
-I could not confirm a direct link, so search for it on YouTube yourself. It is best after you finish Week 3,
+I could not confirm a direct link, so search for it on YouTube yourself. It is best after you finish Week 4,
 because it moves fast.
 
 **Don't do yet:** CS50, Codeforces and HackerRank. They are good, but too much for week 1.
-CS50 can come later as a second pass. Codeforces is for after Week 4.
+CS50 can come later as a second pass. Codeforces is for after Week 7.
