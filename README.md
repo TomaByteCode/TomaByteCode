@@ -12,7 +12,7 @@
 
 Hi, I'm Toma. I'm an IT student from Czechia, and I'm learning to program from scratch. I started without any real background, so I'm going step by step: first the fundamentals, then small projects to see whether I actually understood them.
 
-I haven't decided on a specialization yet. Right now I'm trying different areas to see what I enjoy, and I would rather figure that out slowly than pick something just because it's popular. Most of what I make is small: exercises, experiments and the occasional prototype.
+I've chosen **cybersecurity** as my specialization. It pulls together the things I already enjoyed most: Linux, networking and understanding how systems work underneath. Most of what I make is small: exercises, experiments and the occasional prototype.
 
 ## What I'm building
 
@@ -36,12 +36,12 @@ I'm working on four languages, each for a different reason. C is for understandi
 
 ## What comes next
 
-Later I want to learn SQL properly with PostgreSQL and get comfortable with Docker. None of that is urgent. It's the direction I'm heading once the basics feel solid.
+For security, that means getting the fundamentals solid first: networking, Linux and how attacks actually work, then a lot of hands-on practice. Alongside that I want to learn SQL properly with PostgreSQL and get comfortable with Docker.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,docker&theme=dark" alt="PostgreSQL, Docker" />
 </p>
 
-## What I'm curious about
+## Why cybersecurity
 
-I'm interested in systems programming, backend development, databases, game development, Linux administration, networking and security. They all connect somewhere, which is part of why I find it hard to choose just one yet. For now I'm happy to keep exploring, building small things and learning how they work underneath.
+Security connects everything I was already curious about: networking, Linux administration, systems programming, backend development and databases. To protect a system, or to find where it breaks, you have to understand how it works underneath, and that's the part I enjoy most.
