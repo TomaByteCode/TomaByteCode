@@ -16,10 +16,10 @@ I haven't decided on a specialization yet. Right now I'm trying different areas 
 
 ## What I use right now
 
-My daily setup is Visual Studio Code on Omarchy (Arch Linux with Hyprland), with Git and GitHub for version control. I also use AI tools like ChatGPT, Claude and Gemini. I use them to understand things I'm stuck on and to talk through ideas before I write the code myself.
+My daily setup is Neovim on Omarchy (Arch Linux with Hyprland), with Git and GitHub for version control. I also use AI tools like ChatGPT, Claude and Gemini. I use them to understand things I'm stuck on and to talk through ideas before I write the code myself.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,arch,git,github&theme=dark" alt="VS Code, Arch Linux, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=neovim,arch,git,github&theme=dark" alt="Neovim, Arch Linux, Git, GitHub" />
 </p>
 
 ## What I'm learning
@@ -32,10 +32,10 @@ I'm working on four languages, each for a different reason. C++ is for understan
 
 ## What comes next
 
-Later I want to pick up Rust and TypeScript, learn SQL properly with PostgreSQL, and get comfortable with Neovim and Docker. None of that is urgent. It's the direction I'm heading once the basics feel solid.
+Later I want to pick up Rust and TypeScript, learn SQL properly with PostgreSQL, and get comfortable with Docker. None of that is urgent. It's the direction I'm heading once the basics feel solid.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,ts,postgres,neovim,docker&theme=dark" alt="Rust, TypeScript, PostgreSQL, Neovim, Docker" />
+  <img src="https://skillicons.dev/icons?i=rust,ts,postgres,docker&theme=dark" alt="Rust, TypeScript, PostgreSQL, Docker" />
 </p>
 
 ## What I'm curious about
