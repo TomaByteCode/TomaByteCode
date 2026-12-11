@@ -54,7 +54,7 @@
     <circle cx="26" cy="17" r="5" fill="#DB2777" opacity="0.8" />
     <circle cx="44" cy="17" r="5" fill="#7C3AED" opacity="0.8" />
     <circle cx="62" cy="17" r="5" fill="#0284C7" opacity="0.8" />
-    <text x="86" y="21" fill="#5B21B6" font-size="12" class="mono">TomaByteCode@linux-mint: ~/workspace</text>
+    <text x="86" y="21" fill="#5B21B6" font-size="12" class="mono">TomaByteCode@omarchy: ~/workspace</text>
 
     <g transform="translate(64, 112)">
       <text x="0" y="0" fill="#0284C7" font-size="13" letter-spacing="3" class="mono">[ 00 // INITIALIZING_WORKSPACE ]</text>
