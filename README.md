@@ -11,8 +11,6 @@
 ## About me
 
 
-its hacked !!
-
 Hi, I'm Toma. I'm an IT student from Czechia, and I'm learning to program from scratch. I started without any real background, so I'm going step by step: first the fundamentals, then small projects to see whether I actually understood them.
 
 I've chosen **cybersecurity** as my specialization, and inside it I want to go into **reverse engineering**: taking programs apart to see what they really do. It pulls together the things I already enjoyed most: Linux, networking and understanding how systems work underneath. Most of what I make is small: exercises, experiments and the occasional prototype.
