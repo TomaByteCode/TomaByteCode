@@ -1,13 +1,3 @@
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="TomaByteCode" src="./assets/banner-dark.svg" width="100%" />
-</picture>
-
-</div>
-
 ## About me
 
 
@@ -15,13 +5,10 @@ Hi, I'm Toma. I'm an IT student from Czechia, and I'm learning to program from s
 
 I've chosen **cybersecurity** as my specialization, and inside it I want to go into **reverse engineering**: taking programs apart to see what they really do. It pulls together the things I already enjoyed most: Linux, networking and understanding how systems work underneath. Most of what I make is small: exercises, experiments and the occasional prototype.
 
-## What I'm building
-
-**Clipor AI** is an AI video clipper I'm building. It finds the best moments in a long video and turns them into short vertical clips with captions, and the processing runs right in the browser. It's made with TypeScript, React and Vite, and it isn't public yet.
 
 ## What I use right now
 
-My daily setup is Neovim on Omarchy (Arch Linux with Hyprland), with Git and GitHub for version control. I also use AI tools: Claude and Claude Code, Gemini and Nano Banana, and local models running on my own laptop. I use them to understand things I'm stuck on and to talk through ideas before I write the code myself.
+My daily setup is Vscod & Neovim on Omarchy (Arch Linux with Hyprland), with Git and GitHub for version control. I also use AI tools: Gemini and Codex, and local models on my own devices. I use them to understand things I'm stuck on and to talk through ideas before I write the code myself.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=neovim,arch,git,github&theme=dark" alt="Neovim, Arch Linux, Git, GitHub" />
